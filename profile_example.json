@@ -1,0 +1,19 @@
+{
+  "name": "Omar Bouassida",
+  "email": "",
+  "phone": "",
+  "date_of_birth": "",
+  "country": "",
+  "tech_stack": ["example1", "example2"],
+  "experience_years": 0,
+  "resume_path": "./resume.pdf",
+  "portfolio": "https://bo3-portfolio.netlify.app/",
+  "linkedin": "https://linkedin.com/in/omar-Bouassida",
+  "github": "https://github.com/Omar-bit",
+  "preferred_roles": [
+    "Full Stack Developer",
+    "Backend Developer",
+    "Frontend Developer",
+    "Mobile Developer"
+  ]
+}

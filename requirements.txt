@@ -1,0 +1,5 @@
+playwright
+python-dotenv
+google-generativeai
+pydantic
+google.generativeai
